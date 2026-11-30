@@ -57,7 +57,7 @@ docs:
       npm install @testcontainers/elasticsearch --save-dev
       ```
   - id: python
-    url: https://testcontainers-python.readthedocs.io/en/latest/modules/elasticsearch/README.html
+    url: https://testcontainers-python.readthedocs.io/en/testcontainers-v4.15.0/community/elasticsearch.html
     maintainer: core
     example: |
       ```python
@@ -72,8 +72,10 @@ docs:
               print(response.read().decode())
       ```
     installation: |
+      This example requires Python 3.10 or later.
+
       ```bash
-      pip install testcontainers[elasticsearch]
+      pip install "testcontainers[elasticsearch]>=4.15.0"
       ```
   - id: rust
     url: https://docs.rs/testcontainers-modules/latest/testcontainers_modules/elastic_search/struct.ElasticSearch.html
