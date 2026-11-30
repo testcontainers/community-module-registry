@@ -65,7 +65,7 @@ docs:
 
       from testcontainers.community.elasticsearch import ElasticSearchContainer
 
-      with ElasticSearchContainer("elasticsearch:8.3.3", mem_limit="3G") as es:
+      with ElasticSearchContainer("elasticsearch:8.12.2", mem_limit="3G") as es:
           host = es.get_container_host_ip()
           port = es.get_exposed_port(es.port)
           with urllib.request.urlopen(f"http://{host}:{port}") as response:
