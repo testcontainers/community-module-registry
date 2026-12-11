@@ -61,18 +61,18 @@ docs:
       pip install testcontainers[vault]
       ```
   - id: dotnet
-    url: https://github.com/ferhatblnk/drydock-testcontainers-vault
-    maintainer: community
+    url: https://www.nuget.org/packages/Testcontainers.Vault
+    maintainer: core
     example: |
       ```csharp
-      var vault = new VaultBuilder("hashicorp/vault:2.1")
-          .WithInitCommand("secrets enable transit", "kv put secret/app user=demo")
-          .Build();
-      await vault.StartAsync();
+      var vaultContainer = new VaultBuilder("hashicorp/vault:2.2")
+        .WithInitCommand("secrets enable transit", "kv put secret/app user=demo")
+        .Build();
+      await vaultContainer.StartAsync();
       ```
     installation: |
       ```bash
-      dotnet add package Drydock.Testcontainers.Vault
+      dotnet add package Testcontainers.Vault
       ```
 description: |
   HashiCorp Vault is an identity-based secrets and encryption management system for storing API encryption keys, passwords, and certificates.

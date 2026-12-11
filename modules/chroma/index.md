@@ -30,6 +30,19 @@ docs:
       ```bash
       go get github.com/testcontainers/testcontainers-go/modules/chroma
       ```
+  - id: dotnet
+    url: https://www.nuget.org/packages/Testcontainers.Chroma
+    maintainer: core
+    example: |
+      ```csharp
+      var chromaContainer = new ChromaBuilder("chromadb/chroma:1.5.9")
+        .Build();
+      await chromaContainer.StartAsync();
+      ```
+    installation: |
+      ```bash
+      dotnet add package Testcontainers.Chroma
+      ```
   - id: nodejs
     url: https://node.testcontainers.org/modules/chromadb/
     maintainer: core
