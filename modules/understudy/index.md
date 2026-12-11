@@ -30,13 +30,15 @@ docs:
       ```
     installation: |
       ```bash
-      pip install testcontainers-understudy
+      pip install testcontainers-understudy boto3
       ```
   - id: nodejs
     url: https://github.com/sustinbebustin/understudy/tree/main/testcontainers/node
     maintainer: community
     example: |
       ```javascript
+      import { UNDERSTUDY_IMAGE, UnderstudyContainer } from "testcontainers-understudy";
+
       const understudy = await new UnderstudyContainer(UNDERSTUDY_IMAGE).start();
       ```
     installation: |
