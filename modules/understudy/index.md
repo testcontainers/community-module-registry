@@ -5,7 +5,7 @@ categories:
 docs:
   - id: go
     url: https://github.com/sustinbebustin/understudy/tree/main/testcontainers/go
-    maintainer: official
+    maintainer: community
     example: |
       ```go
       ctr, err := understudy.Run(ctx, understudy.DefaultImage)
@@ -16,7 +16,7 @@ docs:
       ```
   - id: python
     url: https://github.com/sustinbebustin/understudy/tree/main/testcontainers/python
-    maintainer: official
+    maintainer: community
     example: |
       ```python
       import os
@@ -34,7 +34,7 @@ docs:
       ```
   - id: nodejs
     url: https://github.com/sustinbebustin/understudy/tree/main/testcontainers/node
-    maintainer: official
+    maintainer: community
     example: |
       ```javascript
       const understudy = await new UnderstudyContainer(UNDERSTUDY_IMAGE).start();
