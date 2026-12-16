@@ -1,0 +1,13 @@
+<svg width="60" height="60" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <polygon points="80,14 137.16,47 137.16,113 80,146 22.84,113 22.84,47" fill="none" stroke="#8b5a30" stroke-width="2.5"/>
+  <polygon points="80,32 121.57,56 121.57,104 80,128 38.43,104 38.43,56" fill="#1a1410" stroke="#c47a3a" stroke-width="2.5"/>
+  <line x1="80" y1="14" x2="80" y2="32" stroke="#8b5a30" stroke-width="1.5" opacity="0.5"/>
+  <line x1="137.16" y1="47" x2="121.57" y2="56" stroke="#8b5a30" stroke-width="1.5" opacity="0.5"/>
+  <line x1="137.16" y1="113" x2="121.57" y2="104" stroke="#8b5a30" stroke-width="1.5" opacity="0.5"/>
+  <line x1="80" y1="146" x2="80" y2="128" stroke="#8b5a30" stroke-width="1.5" opacity="0.5"/>
+  <line x1="22.84" y1="113" x2="38.43" y2="104" stroke="#8b5a30" stroke-width="1.5" opacity="0.5"/>
+  <line x1="22.84" y1="47" x2="38.43" y2="56" stroke="#8b5a30" stroke-width="1.5" opacity="0.5"/>
+  <polygon points="80,54 102.52,67 102.52,93 80,106 57.48,93 57.48,67" fill="#c47a3a"/>
+  <polygon points="80,64 93.86,72 93.86,88 80,96 66.14,88 66.14,72" fill="#e8956a"/>
+  <circle cx="80" cy="80" r="5" fill="#f5c4a0"/>
+</svg>
