@@ -43,6 +43,17 @@ docs:
       ```bash
       npm install @testcontainers/s3mock --save-dev
       ```
+  - id: rust
+    url: https://docs.rs/testcontainers-modules/latest/testcontainers_modules/s3mock/struct.S3Mock.html
+    maintainer: community
+    example: |
+      ```rust
+      testcontainers_modules::s3mock::S3Mock::default().start()
+      ```
+    installation: |
+      ```bash
+      cargo add -F s3mock --dev testcontainers-modules
+      ```
 
 description: |
     S3Mock is a popular open-source library that allows mock testing against many S3 APIs.

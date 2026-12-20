@@ -55,6 +55,17 @@ docs:
       ```bash
       npm install @testcontainers/toxiproxy --save-dev
       ```
+  - id: rust
+    url: https://docs.rs/testcontainers-modules/latest/testcontainers_modules/toxiproxy/struct.Toxiproxy.html
+    maintainer: community
+    example: |
+      ```rust
+      testcontainers_modules::toxiproxy::Toxiproxy::default().start()
+      ```
+    installation: |
+      ```bash
+      cargo add -F toxiproxy --dev testcontainers-modules
+      ```
 description: |
   Toxiproxy is a framework for simulating network conditions. It's made specifically to work in testing, CI and development environments, supporting deterministic tampering with connections, but with support for randomized chaos and customization.
 ---

@@ -74,6 +74,17 @@ docs:
       ```bash
       dotnet add package Testcontainers.Vault
       ```
+  - id: rust
+    url: https://docs.rs/testcontainers-modules/latest/testcontainers_modules/hashicorp_vault/struct.HashicorpVault.html
+    maintainer: community
+    example: |
+      ```rust
+      testcontainers_modules::hashicorp_vault::HashicorpVault::default().start()
+      ```
+    installation: |
+      ```bash
+      cargo add -F hashicorp_vault --dev testcontainers-modules
+      ```
 description: |
   HashiCorp Vault is an identity-based secrets and encryption management system for storing API encryption keys, passwords, and certificates.
 ---
