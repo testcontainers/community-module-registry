@@ -9,7 +9,12 @@ docs:
     example: |
       ```go
       hc, err := homecloud.Run(context.Background(), homecloud.DefaultImage)
-      cfg := hc.AWSConfig()
+      testcontainers.CleanupContainer(t, hc)
+      if err != nil {
+        t.Fatal(err)
+      }
+      client := s3.NewFromConfig(hc.AWSConfig(), func(o *s3.Options) { o.UsePathStyle = true })
+      _, err = client.ListBuckets(context.Background(), &s3.ListBucketsInput{})
       ```
     installation: |
       ```bash
