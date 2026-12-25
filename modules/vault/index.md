@@ -60,6 +60,20 @@ docs:
       ```bash
       pip install testcontainers[vault]
       ```
+  - id: dotnet
+    url: https://www.nuget.org/packages/Testcontainers.Vault
+    maintainer: core
+    example: |
+      ```csharp
+      var vaultContainer = new VaultBuilder("hashicorp/vault:2.2")
+        .WithInitCommand("secrets enable transit", "kv put secret/app user=demo")
+        .Build();
+      await vaultContainer.StartAsync();
+      ```
+    installation: |
+      ```bash
+      dotnet add package Testcontainers.Vault
+      ```
 description: |
   HashiCorp Vault is an identity-based secrets and encryption management system for storing API encryption keys, passwords, and certificates.
 ---
