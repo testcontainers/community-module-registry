@@ -72,7 +72,7 @@ docs:
       npm install @testcontainers/azurite --save-dev
       ```
   - id: rust
-    url: https://docs.rs/testcontainers-modules/latest/testcontainers_modules/index.html
+    url: https://docs.rs/testcontainers-modules/latest/testcontainers_modules/azurite/struct.Azurite.html
     maintainer: community
     example: |
       ```rust

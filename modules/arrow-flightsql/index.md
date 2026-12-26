@@ -4,7 +4,7 @@ categories:
   - other
 docs:
   - id: rust
-    url: https://docs.rs/testcontainers-modules/latest/testcontainers_modules/index.html
+    url: https://docs.rs/testcontainers-modules/latest/testcontainers_modules/arrow_flightsql/struct.ArrowFlightSQL.html
     maintainer: community
     example: |
       ```rust

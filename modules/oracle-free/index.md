@@ -57,6 +57,18 @@ docs:
       ```bash
       pip install testcontainers[oracle-free]
       ```
+  - id: rust
+    url: https://docs.rs/testcontainers-modules/latest/testcontainers_modules/oracle/free/struct.Oracle.html
+    maintainer: community
+    example: |
+      ```rust
+      // On slower machines more time needed than 60 seconds may be required (see `with_startup_timeout`).
+      testcontainers_modules::oracle::free::Oracle::default().start()
+      ```
+    installation: |
+      ```bash
+      cargo add -F oracle --dev testcontainers-modules
+      ```
 description: |
   Oracle Database Free is a free edition of the world's leading database specifically designed for anybody to develop, learn, and run on Oracle Database for free.
 ---
