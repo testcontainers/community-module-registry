@@ -72,6 +72,17 @@ docs:
       ```bash
       pip install testcontainers[cassandra]
       ```
+  - id: rust
+    url: https://docs.rs/testcontainers-modules/latest/testcontainers_modules/cassandra/struct.Cassandra.html
+    maintainer: community
+    example: |
+      ```rust
+      testcontainers_modules::cassandra::Cassandra::default().start()
+      ```
+    installation: |
+      ```bash
+      cargo add -F cassandra --dev testcontainers-modules
+      ```
 description: |
   Cassandra is a free and open source, distributed NoSQL database management system. It is designed to handle large amounts of data across many commodity servers, providing high availability with no single point of failure.
 ---

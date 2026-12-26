@@ -71,6 +71,17 @@ docs:
       ```bash
       pip install testcontainers[localstack]
       ```
+  - id: rust
+    url: https://docs.rs/testcontainers-modules/latest/testcontainers_modules/localstack/struct.LocalStack.html
+    maintainer: community
+    example: |
+      ```rust
+      testcontainers_modules::localstack::LocalStack::default().start()
+      ```
+    installation: |
+      ```bash
+      cargo add -F localstack --dev testcontainers-modules
+      ```
 description: |
   LocalStack is a fully functional local AWS cloud stack. This module allows you to develop your cloud and serverless apps without actually using the cloud.
 ---
