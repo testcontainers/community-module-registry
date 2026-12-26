@@ -83,6 +83,17 @@ docs:
       ```bash
       pip install testcontainers[google]
       ```
+  - id: rust
+    url: https://docs.rs/testcontainers-modules/latest/testcontainers_modules/google_cloud_sdk_emulators/struct.CloudSdk.html
+    maintainer: community
+    example: |
+      ```rust
+      testcontainers_modules::google_cloud_sdk_emulators::CloudSdk::firestore().start()
+      ```
+    installation: |
+      ```bash
+      cargo add -F google_cloud_sdk_emulators --dev testcontainers-modules
+      ```
 description: |
   Google's Cloud SDK provides a platform to work with the services provided through their Cloud Platform.
   Currently, this module supports Bigtable, Datastore, Firestore, Spanner, and Pub/Sub emulators.

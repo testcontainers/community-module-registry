@@ -70,6 +70,17 @@ docs:
       ```bash
       pip install testcontainers[weaviate]
       ```
+  - id: rust
+    url: https://docs.rs/testcontainers-modules/latest/testcontainers_modules/weaviate/struct.Weaviate.html
+    maintainer: community
+    example: |
+      ```rust
+      testcontainers_modules::weaviate::Weaviate::default().start()
+      ```
+    installation: |
+      ```bash
+      cargo add -F weaviate --dev testcontainers-modules
+      ```
 description: |
   Weaviate is an open source, AI-native vector database that helps developers create intuitive and reliable AI-powered applications.
 ---
