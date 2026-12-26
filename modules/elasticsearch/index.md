@@ -57,16 +57,25 @@ docs:
       npm install @testcontainers/elasticsearch --save-dev
       ```
   - id: python
-    url: https://testcontainers-python.readthedocs.io/en/latest/modules/elasticsearch/README.html
+    url: https://testcontainers-python.readthedocs.io/en/testcontainers-v4.15.0/community/elasticsearch.html
     maintainer: core
     example: |
       ```python
-      with ElasticSearchContainer(f'elasticsearch:8.3.3', mem_limit='3G') as es:
-          resp = urllib.request.urlopen(es.get_url())
+      import urllib.request
+
+      from testcontainers.community.elasticsearch import ElasticSearchContainer
+
+      with ElasticSearchContainer("elasticsearch:8.12.2", mem_limit="3G") as es:
+          host = es.get_container_host_ip()
+          port = es.get_exposed_port(es.port)
+          with urllib.request.urlopen(f"http://{host}:{port}") as response:
+              print(response.read().decode())
       ```
     installation: |
+      This example requires Python 3.10 or later.
+
       ```bash
-      pip install testcontainers[elasticsearch]
+      pip install "testcontainers[elasticsearch]>=4.15.0"
       ```
   - id: rust
     url: https://docs.rs/testcontainers-modules/latest/testcontainers_modules/elastic_search/struct.ElasticSearch.html
