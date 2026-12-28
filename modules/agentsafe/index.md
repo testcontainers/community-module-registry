@@ -24,5 +24,5 @@ docs:
       </dependency>
       ```
 description: |
-  AgentSafe is the open-source runtime for Decionis Control. It sits in front of an AI agent's writes, decides each one on your own signed policy before it reaches your service, holds exceptions for a person, and keeps a chained record of every decision that verifies offline. The module runs the gateway for a test with no account, and sends nothing outside the container.
+  AgentSafe is the open-source runtime for Decionis Control. It sits in front of an AI agent's writes, decides each one on your own signed policy before it reaches your service, holds exceptions for a person, and keeps a chained record of every decision that verifies offline. The module runs the gateway for a test with no Decionis account: it sends nothing to Decionis, and the only requests it makes are the ones it forwards to the upstream you name.
 ---
