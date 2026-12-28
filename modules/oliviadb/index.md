@@ -9,7 +9,7 @@ docs:
     example: |
       ```java
       @Container
-      static OliviaDbContainer db = new OliviaDbContainer("ghcr.io/oliviadb/oliviadb:0.5.5")
+      static OliviaDbContainer db = new OliviaDbContainer("ghcr.io/oliviadb/oliviadb:0.7.0")
               .withSchema(Path.of("src/main/resources/ledger.olv"))
               .withKey("teller", Map.of());
       ```
@@ -18,10 +18,10 @@ docs:
       <dependency>
           <groupId>com.olivia-db</groupId>
           <artifactId>oliviadb-testcontainers</artifactId>
-          <version>0.5.5</version>
+          <version>0.7.0</version>
           <scope>test</scope>
       </dependency>
       ```
 description: |
-  OliviaDB is an Apache-2.0 hierarchical database: a record and its children are stored and read as one tree, with serializable transactions and field-level access profiles. The module starts the server image, generates a certificate and keys, and hands the test a client.
+  OliviaDB is an Apache-2.0 next-generation database for the agentic enterprise: business applications and AI agents on the same transactional data, with a record and its children read in one call and access rules per agent. The module starts the server image, generates a certificate and keys, and hands the test a client.
 ---
