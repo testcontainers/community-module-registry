@@ -40,6 +40,7 @@ docs:
       ```
 description: |
   Odoo is an open-source ERP and business applications suite.
-  These community modules provision disposable Odoo 18 and 19 containers with PostgreSQL,
-  module installation, and database snapshots for integration testing.
+  These Node.js and Python community modules provision disposable Odoo 18 and 19
+  instances with PostgreSQL, automatic module installation, database snapshots,
+  and authenticated clients for fast, isolated integration testing.
 ---
