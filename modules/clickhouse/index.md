@@ -67,6 +67,7 @@ docs:
     installation: |
       ```bash
       cargo add -F clickhouse --dev testcontainers-modules
+      ```
   - id: nodejs
     url: https://node.testcontainers.org/modules/clickhouse/
     maintainer: core

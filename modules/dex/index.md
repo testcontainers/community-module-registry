@@ -22,6 +22,17 @@ docs:
           <scope>test</scope>
       </dependency>
       ```
+  - id: rust
+    url: https://docs.rs/testcontainers-modules/latest/testcontainers_modules/dex/struct.Dex.html
+    maintainer: community
+    example: |
+      ```rust
+      testcontainers_modules::dex::Dex::default().start()
+      ```
+    installation: |
+      ```bash
+      cargo add -F dex --dev testcontainers-modules
+      ```
 description: |
   Dex is an identity service that uses OpenID Connect to drive authentication for other apps.
 
