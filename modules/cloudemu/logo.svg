@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+  <defs>
+    <linearGradient id="cloudemu-trail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A93C0B" stop-opacity="0"/>
+      <stop offset="1" stop-color="#A93C0B"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0.86 11.72) scale(0.4)">
+    <g fill="url(#cloudemu-trail)">
+      <rect x="16" y="34" width="53" height="4.5" rx="2.25"/>
+      <rect x="10" y="46" width="49" height="4.5" rx="2.25"/>
+      <rect x="6" y="58" width="50" height="4.5" rx="2.25"/>
+    </g>
+    <g fill="#101613">
+      <circle cx="96" cy="45" r="23"/>
+      <circle cx="128" cy="53" r="16"/>
+      <circle cx="76" cy="55" r="15"/>
+      <rect x="76" y="51" width="68" height="20" rx="10"/>
+    </g>
+    <path d="M90 40 L99 48.5 L90 57" stroke="#F1EFE7" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <rect x="105" y="51.5" width="17" height="6" rx="3" fill="#FF6B2C"/>
+  </g>
+</svg>
